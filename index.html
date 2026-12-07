@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="de">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101226"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; img-src data:; base-uri 'none'; form-action 'none'"><meta name="description" content="Subhack.net ist ein fiktives Terminal-Rätsel von PB Labs."><title>Subhack.net · Am Rande des Hub</title>
+<style>
+:root{color-scheme:dark;--bg:#0e1020;--pane:#171a30;--edge:#303753;--ink:#f4f3ff;--muted:#a9b5d1;--mint:#80f8cd;--rose:#ffa7d4;--gold:#ffda8b;font-family:system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:radial-gradient(ellipse at 87% 1%,#3b2148 0%,transparent 42%),radial-gradient(ellipse at 4% 72%,#142c40 0%,transparent 42%),var(--bg);min-height:100vh}button,input{font:inherit}button{cursor:pointer;min-height:44px;background:#242a47;color:var(--ink);border:1px solid #495473;border-radius:.65rem;padding:.54rem .8rem;text-align:left}button:hover,button:focus-visible{border-color:var(--mint)}button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--mint);outline-offset:3px}button:disabled{opacity:.55;cursor:default}.primary{background:var(--mint);border-color:var(--mint);color:#08241a;font-weight:800;text-align:center}.wrap{max-width:1120px;padding:clamp(16px,4vw,48px);margin:auto}.mast{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font:700 12px ui-monospace,monospace;letter-spacing:.13em;color:var(--mint)}.signal{display:inline-block;width:8px;height:8px;background:var(--mint);border-radius:50%;box-shadow:0 0 16px var(--mint);margin-right:7px}.intro{margin:clamp(18px,4vw,42px) 0 24px}h1{font-size:clamp(36px,8vw,84px);line-height:.96;letter-spacing:-.075em;margin:10px 0 8px}h1 span{color:var(--rose)}.subtitle{font-size:clamp(17px,3vw,26px);font-weight:550;margin:0;color:#dce1f9}.deck{color:var(--muted);max-width:55ch;margin:.7em 0;line-height:1.55}.grid{display:grid;grid-template-columns: minmax(0,1.52fr) minmax(250px,1fr);gap:14px;align-items:start}.panel{background:color-mix(in srgb,var(--pane) 94%,transparent);border:1px solid var(--edge);border-radius:1rem;overflow:hidden;min-width:0}.bar{padding:10px 14px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:var(--muted);font:700 12px ui-monospace,monospace;letter-spacing:.08em;background:#1f233b}.screen{height:clamp(152px,29vh,300px);overflow:auto;padding:14px;white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.53 ui-monospace,monospace;background:#101222}.screen p{margin:0 0 .45rem}.screen .good{color:var(--mint)}.screen .bad{color:var(--gold)}.screen .cmd{color:var(--rose)}.command{display:flex;gap:8px;padding:10px}.command input{flex:1;min-width:0;height:44px;border:1px solid var(--edge);border-radius:.5rem;padding:0 .7rem;background:#0e1020;color:var(--ink);font:16px ui-monospace,monospace}.quick{padding:0 10px 10px;display:flex;gap:6px;flex-wrap:wrap}.quick button{font:700 12px ui-monospace,monospace}.casebody{padding:15px}.casebody h2{margin:.12rem 0 .45rem;font-size:1.25rem}.casebody p{margin:.45rem 0;color:#d0d6ed;line-height:1.46}.casebody .eyebrow{font:700 12px ui-monospace,monospace;color:var(--mint);letter-spacing:.08em}.board{display:grid;gap:6px;margin:.7rem 0}.board button{overflow-wrap:anywhere}.board .read{border-color:#55977e}.evidence{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.55;background:#101222;border:1px solid var(--edge);padding:.65rem .75rem;margin:.5rem 0 .75rem;border-radius:.6rem;font:13px/1.5 ui-monospace,monospace;color:#c7ffe9}.actions{display:flex;gap:6px;flex-wrap:wrap}.ops{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:11px 0}.ops button,summary{font-size:.85rem;color:var(--muted)}.track{display:flex;gap:5px;width:min(180px,40vw)}.track i{height:6px;flex:1;border-radius:20px;background:#414663}.track .on{background:var(--mint)}.track .current{background:var(--rose)}.status{font:700 12px ui-monospace,monospace;color:var(--gold)}details{border:1px dashed #464864;border-radius:.7rem;padding:.6rem .8rem;margin-top:.75rem}summary{cursor:pointer;padding:.35rem 0}footer{margin-top:24px;color:var(--muted);font:12px/1.6 ui-monospace,monospace}footer strong{color:var(--rose)}.suggestion{width:100%;margin-top:.65rem}a{color:var(--mint)}
+@media(max-width:720px){.grid{grid-template-columns:1fr}.wrap{padding-top:18px}.intro{margin:19px 0 14px}.grid .panel:first-child{order:2}.grid .panel:nth-child(2){order:1}.casebody{padding:12px}.board{grid-template-columns:repeat(2,minmax(0,1fr))}.board button{font-size:.82rem}.screen{height:190px}.ops{padding-top:8px}}@media(prefers-reduced-motion:no-preference){button{transition:border-color .15s,background-color .15s}}
+</style></head>
+<body><main class="wrap">
+<header class="mast"><span><i class="signal" aria-hidden="true"></i>PB LABS / NACHTTERMINAL</span><span>OFFLINE-SIMULATION / V.01</span></header>
+<div class="intro"><h1>Subhack<span>.net</span></h1><p class="subtitle">Am Rande des Hub</p><p class="deck">Um 02:27 Uhr verschwindet im Nachtarchiv zum ersten Mal eine Erinnerung. Der Hub sagt: alles normal. Lies die Spuren, bevor du ihm glaubst.</p></div>
+<div class="ops"><div class="track" id="track" aria-label="Fallfortschritt"></div><button id="reset" type="button">Neu starten</button></div>
+<div class="grid">
+<section class="panel" aria-labelledby="term-title"><div class="bar"><span id="term-title">▣ CURSOR / TERMINAL</span><span id="mode">NORMALMODUS</span></div>
+<div id="screen" class="screen" role="log" aria-live="polite" tabindex="0" aria-label="Terminalausgabe"></div>
+<form id="terminal" class="command"><input id="entry" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="100" aria-label="Spielbefehl" placeholder="z. B. hilfe"><button class="primary" type="submit">Senden</button></form>
+<div class="quick"><button type="button" data-cmd="hilfe">Hilfe</button><button type="button" data-cmd="akten">Akten</button><button type="button" data-cmd="status">Status</button><button type="button" data-cmd="leer">Leeren</button></div>
+</section>
+<section class="panel" aria-labelledby="case-title"><div class="bar"><span>◇ FALLENDOSSIER</span><span id="case-number"></span></div><div class="casebody" id="casebody">
+<div class="eyebrow" id="site-code"></div><h2 id="case-title"></h2><p id="brief"></p><div id="files" class="board"></div><div id="evidence" class="evidence" aria-live="polite" hidden></div><div id="decision" class="actions"></div><div id="hint-box"></div>
+<details><summary>Cheatmodus / Werkstatt</summary><p>Zeigt die Lösung oder lässt einen Fall überspringen. Benutzung steht im Abschlussbericht.</p><div class="actions"><button id="cheat" type="button">Cheatmodus: aus</button><button id="reveal" type="button" disabled>Lösung zeigen</button><button id="skip" type="button" disabled>Fall überspringen</button></div></details>
+</div></section>
+</div>
+<footer><strong>PB LABS</strong> · Ein eigenes Spiel. Keine echten Rechner, keine Systembefehle. Dein Spielstand bleibt in diesem Browser.</footer>
+</main>
+<script>
+'use strict';
+const CASES=[
+ {code:'KNOTEN 01 / NACHTARCHIV',title:'Die vertauschte Anzeige',brief:'Welcher Kanal gehört zur Kühlpumpe? Vergleiche Legende und Anzeigen, nicht bloß die Zahlen.',files:[
+ ['anzeige','DISPLAY / 02:27\nKanal A: 42 Einheiten.\nKanal B: 18 Einheiten.'],
+ ['legende','WARTUNG / 02:21 / Revision 7\nVerdrahtung nach dem Umbau: Kanal A = Versorgung. Kanal B = Kühlpumpe. Alte Legenden außer Kraft.\nREA-Beleg: hub-snapshot.sqlite · SHA-256 bc57f9c0735a…'],
+ ['archiv','ARCHIV / VOR UMBAU / Revision 6\nKanal A = Kühlpumpe. Kanal B = Versorgung.']],
+ opts:[['a','Kanal A'],['b','Kanal B'],['offen','Nicht entscheidbar']],correct:'b',why:'Revision 7 ordnet Kanal B der Kühlpumpe zu. Die ältere Legende ist überholt.',wrong:'Die Kanalnummer ist kein Beleg. Welche Legende gilt nach dem Umbau?'},
+ {code:'KNOTEN 02 / ECHO',title:'Das Protokoll aus der Zukunft',brief:'Welches Protokoll belegt den tatsächlich eingetretenen Neustart um 02:31 Uhr?',files:[
+ ['echo','ECHO / 02:29\nNeustart für 02:31 vorgesehen.\nBelegart: Planung.'],
+ ['register','REGISTER / 02:32\n02:31:06 · Neustart quittiert.\nBelegart: Ausführungsprotokoll.'],
+ ['notiz','SCHICHTNOTIZ / 02:30\nVermutlich startet er gleich.\nBelegart: Beobachterannahme.']],
+ opts:[['echo','Echo'],['register','Register'],['notiz','Schichtnotiz']],correct:'register',why:'Das Register protokolliert den ausgeführten Neustart. Planung und Vermutung belegen ihn nicht.',wrong:'Eine geplante oder erwartete Handlung ist noch keine ausgeführte Handlung.'},
+ {code:'KNOTEN 03 / HUBRAND',title:'Das fehlende Stück',brief:'Ist belegt, dass die Erinnerung gelöscht wurde? Stelle die Behauptung nur auf, wenn die Akten sie tragen.',files:[
+ ['speicher','SPEICHER / 02:34\nKein Eintrag für diesen Slot.\nHinweis: dieser Bericht enthält keinen Löschverlauf.'],
+ ['wartung','WARTUNG / 02:34\nDer zweite Speicherraum wurde nicht gelesen. Status unbekannt.'],
+ ['funk','FUNK / 02:35\n„Dann wurde sie bestimmt gelöscht.“\nAbsender: ECHO. Kein Protokoll beigefügt.']],
+ opts:[['geloescht','Löschung belegt'],['gerettet','Erinnerung gerettet'],['offen','Offen lassen']],correct:'offen',why:'Ein leerer Slot beweist keine Löschung. Der zweite Speicherraum ist nicht geprüft. Du meldest nur, was du belegen kannst.',wrong:'Die Akten zeigen einen leeren Slot, aber weder einen Löschvorgang noch eine Rettung.'}
+];
+const KEY='pb-subhack-v1';const fresh=()=>({i:0,opened:[],last:null,cheat:false,assisted:false,wrong:0,skips:0,hints:0});
+function readState(){try{const x=JSON.parse(localStorage.getItem(KEY));if(!x||!Number.isInteger(x.i)||x.i<0||x.i>CASES.length||!Array.isArray(x.opened))return fresh();return {...fresh(),...x};}catch{return fresh()}}
+let s=readState();const $=id=>document.getElementById(id);
+function save(){try{localStorage.setItem(KEY,JSON.stringify(s));}catch{}}
+function write(t,kind=''){const e=document.createElement('p');e.textContent=t;e.className=kind;$('screen').append(e);while($('screen').childElementCount>55)$('screen').firstElementChild.remove();$('screen').scrollTop=$('screen').scrollHeight;}
+function control(text,fn){const b=document.createElement('button');b.type='button';b.textContent=text;b.addEventListener('click',fn);return b;}
+function advance(skipped=false){if(skipped){s.assisted=true;s.skips++;}s.i++;s.opened=[];s.last=null;save();render();if(s.i===CASES.length)write('VERBINDUNG GETRENNT. Die Erinnerung bleibt unbestätigt. Der Hub kann dich nicht mehr zum Raten zwingen.','good');else write('NÄCHSTER KNOTEN: '+CASES[s.i].title,'good');}
+function ask(id){const c=CASES[s.i];if(!c)return write('Der Einsatz ist abgeschlossen.');const o=c.opts.find(a=>a[0]===id);if(!o)return write('Unbekannte Auswahl. Nutze die Schaltflächen im Dossier oder tippe „hilfe“.','bad');if(!s.opened.length)return write('Erst eine Akte öffnen. Danach kannst du entscheiden.','bad');
+ if(id===c.correct){write('BESTÄTIGT / '+c.why,'good');advance();}else{s.wrong++;save();write('NICHT BELEGT / '+c.wrong,'bad');}}
+function render(){const c=CASES[s.i];$('track').replaceChildren();CASES.forEach((_,i)=>{const x=document.createElement('i');x.className=i<s.i?'on':i===s.i?'current':'';$('track').append(x)});$('track').setAttribute('aria-label',s.i+' von '+CASES.length+' Fällen abgeschlossen');
+ $('mode').textContent=s.cheat?'CHEATMODUS':'NORMALMODUS';$('cheat').textContent='Cheatmodus: '+(s.cheat?'an':'aus');$('cheat').setAttribute('aria-pressed',String(s.cheat));$('reveal').disabled=!s.cheat||!c;$('skip').disabled=!s.cheat||!c;
+ const preview=c?.files.find(([id])=>id===s.last);$('evidence').hidden=!preview;$('evidence').textContent=preview?.[1]??'';
+ $('files').replaceChildren();$('decision').replaceChildren();$('hint-box').replaceChildren();
+ if(!c){$('case-number').textContent='3 / 3';$('site-code').textContent='ENDSTATION / BERICHT';$('case-title').textContent='Der Hub schweigt.';$('brief').textContent='Drei Knoten abgeschlossen. Fehlversuche: '+s.wrong+' · Hilfen: '+s.hints+' · Übersprungen: '+s.skips+'. '+(s.assisted?'Werkstatthilfe genutzt.':'Ohne Werkstatthilfe.');return;}
+ $('case-number').textContent='0'+(s.i+1)+' / 03';$('site-code').textContent=c.code;$('case-title').textContent=c.title;$('brief').textContent=c.brief;
+ for(const [id] of c.files){const b=control('↳ '+id+'.log',()=>run('spur '+id));b.classList.toggle('read',s.opened.includes(id));$('files').append(b);}
+ for(const [id,label] of c.opts)$('decision').append(control(label,()=>run('wahl '+id)));
+}
+function run(raw){const cmd=raw.trim().toLowerCase();if(!cmd)return;const [verb,...tail]=cmd.split(/\s+/),arg=tail.join(' ');const c=CASES[s.i];write('› '+cmd,'cmd');
+ switch(verb){
+ case 'hilfe':write('akten · spur DATEI · wahl OPTION · status · leer\nDu kannst Akten und Antworten auch direkt antippen. Der Cheatmodus sitzt im Dossier unter Werkstatt.');break;
+ case 'akten':write(c?c.files.map(([n])=>'↳ '+n).join('\n'):'Keine weiteren Akten.');break;
+ case 'spur':{const f=c?.files.find(([n])=>n===arg.replace(/\.log$/,''));if(!f){write('Diese Spur gehört nicht zu diesem Fall.','bad');break;}if(!s.opened.includes(f[0]))s.opened.push(f[0]);s.last=f[0];save();render();write(f[1]);break;}
+ case 'wahl':ask(arg);break;
+ case 'status':write(c?'AKTUELL / '+c.title+'\nAntworten: '+c.opts.map(([n,t])=>n+' = '+t).join(' · '):'Einsatz beendet.');break;
+ case 'leer':$('screen').replaceChildren();break;
+ default:write('Nur Spielbefehle. Tippe „hilfe“.','bad');
+ }}
+$('terminal').addEventListener('submit',e=>{e.preventDefault();const input=$('entry');run(input.value);input.value='';});
+document.querySelectorAll('[data-cmd]').forEach(b=>b.onclick=()=>run(b.dataset.cmd));
+$('cheat').onclick=()=>{s.cheat=!s.cheat;save();render();write('WERKSTATT / '+(s.cheat?'aktiv':'aus'),'bad')};
+$('reveal').onclick=()=>{const c=CASES[s.i];if(!s.cheat||!c)return;s.assisted=true;s.hints++;save();write('WERKSTATT / '+c.opts.find(a=>a[0]===c.correct)[1]+': '+c.why,'bad');const b=control('Lösung übernehmen',()=>{if(!s.cheat||CASES[s.i]!==c)return;for(const [id] of c.files)if(!s.opened.includes(id))s.opened.push(id);run('wahl '+c.correct)});b.classList.add('suggestion');$('hint-box').replaceChildren(b);};
+$('skip').onclick=()=>{if(s.cheat&&CASES[s.i]){write('WERKSTATT / Fall übersprungen.','bad');advance(true)}};
+$('reset').onclick=()=>{if(!confirm('Diese Runde neu starten?'))return;s=fresh();save();$('screen').replaceChildren();render();write('NEUSTART / Lies die erste Spur.','good');};
+render();write('CURSOR / Die Leitung steht.','good');write('Öffne eine Akte im Dossier oder tippe „hilfe“.');
+</script>
+</body></html>

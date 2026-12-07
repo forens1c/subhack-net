@@ -1,0 +1,38 @@
+{
+  "tool": "rea-agents 7.0.0",
+  "operation": "inspect-sqlite-database",
+  "subject": "hub-snapshot.sqlite",
+  "sha256": "bc57f9c0735a1f47456868454d2c2dbcd27dfa5a8b2d9bbf3cbc1098ec2d3a1f",
+  "columns": [
+    "revision",
+    "kanal",
+    "gerät",
+    "stand"
+  ],
+  "rows": [
+    [
+      "6",
+      "A",
+      "Kühlpumpe",
+      "Archiv"
+    ],
+    [
+      "6",
+      "B",
+      "Versorgung",
+      "Archiv"
+    ],
+    [
+      "7",
+      "A",
+      "Versorgung",
+      "Aktuell"
+    ],
+    [
+      "7",
+      "B",
+      "Kühlpumpe",
+      "Aktuell"
+    ]
+  ]
+}
